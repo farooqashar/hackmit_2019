@@ -2,7 +2,11 @@ const algosdk = require('algosdk');
 
 //Retrieve the token, server and port values for your installation in the kmd.net
 //and kmd.token files within the kmd directory
-const kmdtoken = "33ddbaa45869ef169cfb572af0752016f6577efc2e30bbd8c6383d3b344a41e5";
+const kmdtoken = process.env.KMD_TOKEN;
+if (!kmdtoken) {
+    console.error("Set KMD_TOKEN to the token in your kmd directory's kmd.token file.");
+    process.exit(1);
+}
 const kmdserver = "http://127.0.0.1";
 const kmdport = 7833;
 
