@@ -1,4 +1,5 @@
-const token = "ef920ed2e7e002953f4b29a8af720efe8e4ecc75ff102b165e0472834b25832c1";
+// The algod token comes from config.js (copy config.example.js); it is never committed.
+const token = window.ALGOD_TOKEN || "";
 const server = "http://hacathon.algodev.network";
 const port = 9100;
 const client = new algosdk.Algod(token, server, port);

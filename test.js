@@ -1,6 +1,7 @@
 (function() {
 
-    const atoken = "ef920e2e7e002953f4b29a8af720efe8e4ecc75ff102b165e0472834b25832c1";
+    // The algod token comes from config.js (copy config.example.js); it is never committed.
+    const atoken = window.ALGOD_TOKEN || "";
     const aserver = "http://hackathon.algodev.network";
     const aport = 9100;
 
@@ -86,7 +87,6 @@
             from.value = account;
             var mnemonic = algosdk.secretKeyToMnemonic(acct.sk);
             bu.value = mnemonic;
-            console.log(mnemonic);
             var recovered_account = algosdk.mnemonicToSecretKey(mnemonic);
             console.log(recovered_account.addr);
             var isValid = algosdk.isValidAddress(recovered_account.addr);

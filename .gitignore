@@ -1,0 +1,6 @@
+# Local config with the algod token (copy config.example.js)
+config.js
+
+node_modules/
+.env
+.DS_Store
