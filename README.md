@@ -11,3 +11,9 @@ The 2019 hackathon algod servers that this code points to no longer run, so you'
 
 - **Browser pages** (`main.html`, `test.js`, `payment.js`): copy `config.example.js` to `config.js` and set `window.ALGOD_TOKEN` to your algod API token. `config.js` is gitignored.
 - **Node script** (`try.js`): set `KMD_TOKEN` to the token in your kmd directory's `kmd.token` file, for example `KMD_TOKEN=... node try.js`.
+
+The endpoints themselves are constants in the code, so change them to point at your own servers:
+
+- `test.js`: `aserver` and `aport` (algod)
+- `payment.js`: `server` and `port` (algod)
+- `try.js`: `kmdserver` and `kmdport` (kmd)
